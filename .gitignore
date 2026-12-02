@@ -1,0 +1,13 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Downloaded archives
+*.zip
+__MACOSX/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
